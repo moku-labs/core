@@ -8,7 +8,7 @@
         "@arethetypeswrong/cli": "0.18.2",
         "@arethetypeswrong/core": "0.18.2",
         "@biomejs/biome": "2.4.2",
-        "@moku-labs/ci": "1.5.11",
+        "@moku-labs/ci": "1.5.12",
         "@types/bun": "1.4.2",
         "@vitest/coverage-istanbul": "4.0.18",
         "eslint": "9",
@@ -190,7 +190,7 @@
 
     "@loaderkit/resolve": ["@loaderkit/resolve@1.0.4", "", { "dependencies": { "@braidai/lang": "^1.0.0" } }, "sha512-rJzYKVcV4dxJv+vW6jlvagF8zvGxHJ2+HTr1e2qOejfmGhAApgJHl8Aog4mMszxceTRiKTTbnpgmTO1bEZHV/A=="],
 
-    "@moku-labs/ci": ["@moku-labs/ci@1.5.11", "", { "bin": { "moku-release": "dist/release.mjs" } }, "sha512-+2xY03W64pD8qkCQizN9F0imuC/pACuk8+qk3QqWRlSlfHcQ3Fah/Q0LlHXB34VJXFoT/yfAyDh1tNXbbkP8Fg=="],
+    "@moku-labs/ci": ["@moku-labs/ci@1.5.12", "", { "bin": { "moku-release": "dist/release.mjs" } }, "sha512-oEe0+Ae3bUJW12Rjj0hx6gSRZLHoV0zlvw87R+gGeCUTC54uoLpLBhqKEFZClUzqebr3C14EIW8e9E+H+Ac83Q=="],
 
     "@napi-rs/wasm-runtime": ["@napi-rs/wasm-runtime@1.1.4", "", { "dependencies": { "@tybys/wasm-util": "^0.10.1" }, "peerDependencies": { "@emnapi/core": "^1.7.1", "@emnapi/runtime": "^1.7.1" } }, "sha512-3NQNNgA1YSlJb/kMH1ildASP9HW7/7kYnRI2szWJaofaS1hWmbGI4H+d3+22aGzXXN9IJ+n+GiFVcGipJP18ow=="],
 
